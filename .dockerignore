@@ -1,0 +1,194 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments - exclude entirely for containers
+.env
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# Development tools and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation source (keep compiled docs)
+*.md
+!README.md
+!CHANGELOG.md
+!LICENSE.md
+
+# Tests (exclude from production containers)
+test/
+tests/
+*_test.py
+test_*.py
+pytest.ini
+.pytest_cache/
+.coverage
+.tox/
+
+# Development dependencies
+requirements-dev.txt
+dev-requirements.txt
+Pipfile
+poetry.lock
+uv.lock
+
+# Local configuration files
+*.local
+config.local.*
+local_config.*
+.env.local
+.env.development
+
+# Temporary and cache files
+*.tmp
+*.temp
+*.log
+*.cache
+.cache/
+__pypackages__/
+
+# Build artifacts (keep source, exclude build outputs)
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Data files (usually too large for containers)
+data/
+datasets/
+raw_data/
+processed_data/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.json
+*.xml
+
+# Model artifacts (handle separately via model registry)
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.weights
+*.pth
+*.pt
+*.ckpt
+*.pb
+*.pbtxt
+models/
+checkpoints/
+saved_model/
+
+# Training outputs
+outputs/
+results/
+logs/
+tensorboard_logs/
+mlruns/
+wandb/
+
+# Generated visualizations
+plots/
+figures/
+images/
+
+# Jupyter notebooks (use .py versions in containers)
+*.ipynb
+.ipynb_checkpoints/
+
+# Package manager caches
+pip-wheel-metadata/
+.uv_cache/
+node_modules/
+
+# System and editor files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+
+# Secrets and credentials
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+credentials.json
+.secrets/
+
+# Docker development files
+Dockerfile.dev
+Dockerfile.local
+docker-compose.override.yml
+docker-compose.dev.yml
+.dockerignore.local
+
+# Documentation generation
+docs/_build/
+site/
+.mkdocs/
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Compressed archives
+*.zip
+*.tar
+*.gz
+*.bz2
+*.7z
+*.rar
+
+# OS generated files
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Application specific
+debug_output*.log
+debug_output*.txt
+
+# ML framework specific caches
+.matplotlib/
+.numpy/
+.huggingface/
+sklearn_cache/
+
+# Litestar specific
+*.db
+*.sqlite
+*.sqlite3
+
+# Monitoring and profiling
+*.prof
+*.profile

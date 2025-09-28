@@ -1,0 +1,155 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run main.py",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python",
+				"main.py"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run ternary_incremental/main.py",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python",
+				"ternary_incremental/main.py"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Install Dependencies",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"sync"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Python Interactive Shell",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python"
+			],
+			"problemMatcher": [],
+			"group": "build",
+			"isBackground": true
+		},
+		{
+			"label": "Run Current File",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python",
+				"${file}"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run with Debug Output",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python",
+				"-v",
+				"${file}"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Ternary Demo",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python",
+				"main.py",
+				"--demo"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Start API Server",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python",
+				"main.py",
+				"--api"
+			],
+			"problemMatcher": [],
+			"group": "build",
+			"isBackground": true
+		},
+		{
+			"label": "Run Benchmarks",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python",
+				"main.py",
+				"--benchmark"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Check Dependencies",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python",
+				"main.py",
+				"--check"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Export Documentation",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python",
+				"main.py",
+				"--docs"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Show Project Info",
+			"type": "shell",
+			"command": "uv",
+			"args": [
+				"run",
+				"python",
+				"main.py",
+				"--info"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

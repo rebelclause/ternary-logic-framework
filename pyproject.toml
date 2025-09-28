@@ -1,0 +1,15 @@
+[project]
+name = "ternary"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "litestar>=2.11.0",
+    "scikit-learn>=1.5.0",
+    "httpx>=0.27.0",
+    "rich>=13.7.0",
+    "uvicorn>=0.30.0"
+]

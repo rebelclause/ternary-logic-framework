@@ -1,0 +1,245 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+.vscode/.ropeproject
+!.vscode/tasks.json
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Machine Learning
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.weights
+checkpoints/
+models/
+tensorboard_logs/
+mlruns/
+wandb/
+
+# Data files
+*.csv
+*.tsv
+*.xml
+*.parquet
+*.feather
+*.arrow
+data/
+datasets/
+raw_data/
+processed_data/
+
+# JSON files (but keep important config files)
+*.json
+!pyproject.toml
+!uv.lock
+!.vscode/tasks.json
+!package.json
+!tsconfig.json
+
+# Outputs
+outputs/
+results/
+logs/
+*.log
+*.out
+*.err
+
+# Generated plots and visualizations
+plots/*.png
+plots/*.jpg
+plots/*.jpeg
+plots/*.pdf
+plots/*.svg
+!plots/.gitkeep
+
+# Debug outputs
+debug_output*.log
+debug_output*.txt
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Compressed files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Local configuration
+local_config.py
+local_settings.py
+config.local.json
+
+# Secrets and keys
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+credentials.json
+
+# Docker
+Dockerfile.local
+docker-compose.override.yml
+.dockerignore.local
+
+# UV specific (Python package manager)
+.uv_cache/
+uv.lock.bak
+!uv.lock
+
+# Litestar specific
+*.db
+*.sqlite
+*.sqlite3
+
+# Matplotlib cache
+.matplotlib/
+
+# Numpy cache
+.numpy/
+
+# Cache directories
+.cache/
+__pypackages__/
+
+# Node.js (if any frontend components)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Additional ML/AI frameworks
+# TensorFlow
+*.pb
+*.pbtxt
+saved_model/
+*.tflite
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Hugging Face
+.huggingface/
+models--*/
+
+# Scikit-learn
+sklearn_cache/
